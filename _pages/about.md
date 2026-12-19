@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-Hi there! I'm Daniele Malitesta, a postdoctoral researcher at the Department of AI, Data and Decision Sciences of **LUISS Guido Carli University** (Rome, Italy), where I work with Prof. Vincenzo Lomonaco in the **[COLLAGE lab](https://www.vincenzolomonaco.com/collage-lab)**.
+Hi there! I'm Daniele Malitesta, a postdoctoral researcher at the Department of AI, Data and Decision Sciences of **LUISS Guido Carli University** (Rome, Italy), where I work with Prof. Vincenzo Lomonaco in the **[ATLAS Lab](https://atlas.vincenzolomonaco.com)**.
 
 My research interests span _Graph Machine Learning_, _Recommender Systems_, and _Multimodal Deep Learning_. At LUISS, I'm investigating how these areas can contribute to the development of **agentic AI systems**: in particular, I design novel and efficient graph learning strategies to coordinate communities of agents performing personalized, user-oriented tasks.
 
