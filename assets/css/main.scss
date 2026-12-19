@@ -39,3 +39,20 @@
 @import "vendor/font-awesome/brands";
 @import "vendor/magnific-popup/magnific-popup";
 @import "print";
+/* Collapsible year sections (Publications, Reviews) */
+details.year-block {
+  margin: 0.4em 0;
+  border-bottom: 1px solid #e3e3e3;
+
+  > summary {
+    cursor: pointer;
+    font-size: 1.25em;
+    font-weight: bold;
+    padding: 0.35em 0;
+    list-style-position: inside;
+  }
+
+  &[open] > summary {
+    margin-bottom: 0.5em;
+  }
+}

@@ -11,7 +11,9 @@ This is a non-exhaustive list of the conferences/journals I've been invited to s
 ---
 # Conferences
 
-## 2027
+<details class="year-block" markdown="1">
+<summary>2027</summary>
+
 * ICLR
 * ICML
 * AISTATS
@@ -20,7 +22,11 @@ This is a non-exhaustive list of the conferences/journals I've been invited to s
 * The Web Conf (**Area Chair**)
 * ECIR
 
-## 2026
+</details>
+
+<details class="year-block" markdown="1">
+<summary>2026</summary>
+
 * NeurIPS
 * ICML
 * AISTATS
@@ -32,38 +38,50 @@ This is a non-exhaustive list of the conferences/journals I've been invited to s
 * ECIR
 * UMAP
 
-## 2025
+</details>
+
+<details class="year-block" markdown="1">
+<summary>2025</summary>
+
 * NeurIPS
 * ICML
 * ICLR
 * AAAI
 * LoG
-* KDD (\*\*outstanding reviewer\*\*)
+* KDD (**Outstanding Reviewer**)
 * CIKM
 * RecSys
 * ICTIR
 * ECIR
 * UMAP
 
-## 2024
+</details>
+
+<details class="year-block" markdown="1">
+<summary>2024</summary>
+
 * ICML
 * ICLR
 * ECIR
 * GCLR@AAAI
 * SIGIR
 * CIKM
-* LoG (\*\*outstanding reviewer\*\*)
-* RecSys (\*\*outstanding reviewer\*\*)
+* LoG (**Outstanding Reviewer**)
+* RecSys (**Outstanding Reviewer**)
 * KaRS@RecSys
 * MM
 * ECAI
 * UMAP
 
-## 2023
+</details>
+
+<details class="year-block" markdown="1">
+<summary>2023</summary>
+
 * NeurIPS
 * TGL@NeurIPS
 * LoG
-* RecSys (\*\*outstanding reviewer\*\*)
+* RecSys (**Outstanding Reviewer**)
 * KaRS@RecSys
 * LERI@RecSys
 * EvalRS@KDD
@@ -72,35 +90,61 @@ This is a non-exhaustive list of the conferences/journals I've been invited to s
 * The Web Conf (subreviewer)
 * ISIR-eComm@The Web Conf
 
-## 2022
+</details>
+
+<details class="year-block" markdown="1">
+<summary>2022</summary>
+
 * The Web Conf (subreviewer)
 * LoG
 * KaRS@RecSys
 
-## 2021
+</details>
+
+<details class="year-block" markdown="1">
+<summary>2021</summary>
+
 * MM (subreviewer)
 * CIKM (subreviewer)
 * KaRS@RecSys
 
+</details>
+
 ---
 # Journals
 
-## 2026
+<details class="year-block" markdown="1">
+<summary>2026</summary>
+
 * ACM TORS
 * ACM TOIS
 * ACM TIST
 
-## 2025
+</details>
+
+<details class="year-block" markdown="1">
+<summary>2025</summary>
+
 * IEEE TKDE
 * ACM TOIS
 
-## 2024
+</details>
+
+<details class="year-block" markdown="1">
+<summary>2024</summary>
+
 * ACM CSUR
 * ACM TOIS
 * IEEE TKDE
 * IEEE SPL
 
-## 2023
+</details>
+
+<details class="year-block" markdown="1">
+<summary>2023</summary>
+
 * UMUAI
 * IEEE TKDE
 * ACM TOIS
+
+</details>

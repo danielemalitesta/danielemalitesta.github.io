@@ -18,6 +18,9 @@ _Italic_ stands for corresponding author(s), as reported in the original publica
 
 # Journal papers
 
+<details class="year-block" markdown="1">
+<summary>2026</summary>
+
 * **[Graph Contrastive Learning via Weisfeiler-Leman Dual-View Sampling](https://openreview.net/forum?id=uuk14WVKyj)**  
 Z. Wu, D. Malitesta, G. Nikolentzos, F. D. Malliaros  
 *Transactions on Machine Learning Research (TMLR), 2026*
@@ -35,6 +38,11 @@ D. Malitesta, E. Rossi, C. Pomo, T. Di Noia, F. D. Malliaros
 *IEEE Transactions on Knowledge and Data Engineering (TKDE), 38(5): 3250–3263, 2026*  
 \[[**code**](https://github.com/danielemalitesta/Graph-Missing-Modalities-TKDE)\]
 
+</details>
+
+<details class="year-block" markdown="1">
+<summary>2025</summary>
+
 * **[Large-scale Benchmarks for Multimodal Recommendation with Ducho](https://doi.org/10.1016/j.eswa.2025.130813)**  
 _M. Attimonelli_, _D. Danese_, _A. Di Fazio_, _D. Malitesta_, C. Pomo, T. Di Noia  
 *Expert Systems with Applications (ESWA), Volume 307, 130813, 2025*  
@@ -45,11 +53,14 @@ D. Malitesta, G. Cornacchia, C. Pomo, F. A. Merra, T. Di Noia, E. Di Sciascio
 *ACM Transactions on Recommender Systems (TORS), 3(3): 37:1–37:33, 2025*  
 \[[**code**](https://github.com/sisinflab/Formal-MultiMod-Rec)\]
 
+</details>
+
 ---
 
 # Conference and workshop papers
 
-## 2027
+<details class="year-block" markdown="1">
+<summary>2027</summary>
 
 * **Mosaic: Confidence-Aware Contrastive Learning over Multiplex Tool Graphs for Robust Task Planning**  
 D. Malitesta, G. Gramaglia, E. Tavan, V. Lomonaco  
@@ -59,7 +70,10 @@ D. Malitesta, G. Gramaglia, E. Tavan, V. Lomonaco
 _C. Curri_, _S. J. Idrissi_, _D. Malitesta_, A. Ariza-Casabona, N. Kanakaris, T. Di Noia, F. Narducci  
 *ECIR 2027* (accepted, to appear)
 
-## 2026
+</details>
+
+<details class="year-block" markdown="1">
+<summary>2026</summary>
 
 * **Reproducible Knowledge Distillation Pipelines for Recommendation with RecDistillery**  
 L. Di Gioia, M. Pisicchio, A. C. M. Mancino, D. Malitesta, F. Narducci, T. Di Noia  
@@ -94,7 +108,10 @@ V. A. Martirosyan, D. Malitesta, H. Talbot, J. H. Giraldo, F. D. Malliaros
 *AISTATS 2026*  
 \[[**code**](https://github.com/vmart20/spectral-GNN-regularization)\]
 
-## 2025
+</details>
+
+<details class="year-block" markdown="1">
+<summary>2025</summary>
 
 * **[SmaLLEXT: 1st Workshop on Small and Efficient Large Language Models for Knowledge Extraction](https://doi.org/10.1145/3746252.3761595)**  
 _F. A. Merra_, K. Skračić, D. Malitesta, J. Golebiowski, P. Minervini  
@@ -124,7 +141,10 @@ M. Valentini, A. Ferrara, C. Mallamaci, R. Zampieri, I. Buonfrate, D. Malitesta,
 A. C. M. Mancino, S. Bufi, A. Di Fazio, A. Ferrara, D. Malitesta, C. Pomo, T. Di Noia  
 *SIGIR 2025*
 
-## 2024
+</details>
+
+<details class="year-block" markdown="1">
+<summary>2024</summary>
 
 * **[A Novel Evaluation Perspective on GNNs-based Recommender Systems through the Topology of the User-Item Graph](https://doi.org/10.1145/3640457.3688070)**  
 _D. Malitesta_, _C. Pomo_, V. W. Anelli, A. C. M. Mancino, T. Di Noia, E. Di Sciascio  
@@ -154,7 +174,10 @@ _S. Bufi_, A. C. M. Mancino, A. Ferrara, D. Malitesta, T. Di Noia, E. Di Sciasci
 L. Boratto, D. Malitesta, M. Marras, G. Medda, C. Musto, E. Purificato  
 *ECIR 2024*
 
-## 2023
+</details>
+
+<details class="year-block" markdown="1">
+<summary>2023</summary>
 
 * **[Challenging the Myth of Graph Collaborative Filtering: a Reasoned and Reproducibility-driven Analysis](https://doi.org/10.1145/3604915.3609489)**  
 _V. W. Anelli_, _D. Malitesta_, _C. Pomo_, A. Bellogín, E. Di Sciascio, T. Di Noia  
@@ -198,7 +221,10 @@ _D. Malitesta_, _G. Cornacchia_, C. Pomo, T. Di Noia
 D. Di Palma, V. W. Anelli, D. Malitesta, V. Paparella, C. Pomo, Y. Deldjoo, T. Di Noia  
 *IIR 2023*
 
-## 2022
+</details>
+
+<details class="year-block" markdown="1">
+<summary>2022</summary>
 
 * **[Adversarial Attacks Against Visually Aware Fashion Outfit Recommender Systems](https://doi.org/10.1007/978-3-031-22192-7_4)**  
 M. Attimonelli, G. Amatulli, L. Di Gioia, D. Malitesta, Y. Deldjoo, T. Di Noia  
@@ -223,7 +249,10 @@ Y. Deldjoo, T. Di Noia, _D. Malitesta_, F. A. Merra
 *ECIR 2022*  
 \[[**code**](https://github.com/sisinflab/Content-Style-VRSs)\]
 
-## 2021
+</details>
+
+<details class="year-block" markdown="1">
+<summary>2021</summary>
 
 * **[V-Elliot: Design, Evaluate and Tune Visual Recommender Systems](https://doi.org/10.1145/3460231.3478881)**  
 V. W. Anelli, A. Bellogín, A. Ferrara, D. Malitesta, F. A. Merra, C. Pomo, F. M. Donini, T. Di Noia  
@@ -255,7 +284,10 @@ _V. W. Anelli_, A. Bellogín, A. Ferrara, D. Malitesta, F. A. Merra, _C. Pomo_, 
 *IIR 2021*  
 \[[**code**](https://github.com/sisinflab/elliot)\]
 
-## 2020
+</details>
+
+<details class="year-block" markdown="1">
+<summary>2020</summary>
 
 * **[Assessing Perceptual and Recommendation Mutation of Adversarially-Poisoned Visual Recommenders](https://ceur-ws.org/Vol-2776/paper-6.pdf)**  
 V. W. Anelli, T. Di Noia, D. Malitesta, F. A. Merra  
@@ -271,9 +303,14 @@ T. Di Noia, D. Malitesta, F. A. Merra
 *DSN-W 2020*  
 \[[**code**](https://github.com/sisinflab/TAaMR)\]
 
+</details>
+
 ---
 
 # Pre-prints
+
+<details class="year-block" markdown="1">
+<summary>2025</summary>
 
 * **[FAROS: Fair Graph Generation via Attribute Switching Mechanisms](https://arxiv.org/abs/2507.03728)**  
 _A. Badaoui_, _O. Kharouiche_, _H. Mrabet_, _D. Malitesta_, F. D. Malliaros  
@@ -283,13 +320,23 @@ _A. Badaoui_, _O. Kharouiche_, _H. Mrabet_, _D. Malitesta_, F. D. Malliaros
 A. Ariza-Casabona, N. Kanakaris, D. Malitesta  
 *arXiv preprint, 2025*
 
+</details>
+
+<details class="year-block" markdown="1">
+<summary>2024</summary>
+
 * **[Dot Product is All You Need: Bridging the Gap Between Item Recommendation and Link Prediction](https://arxiv.org/abs/2409.07433)**  
 D. Malitesta, A. C. M. Mancino, P. Minervini, T. Di Noia  
 *arXiv preprint, 2024*
 
+</details>
+
 ---
 
 # Proceedings of organized events
+
+<details class="year-block" markdown="1">
+<summary>2025</summary>
 
 * **[Proceedings of the SmaLLEXT 2025 Workshop: 1st Workshop on Small and Efficient Large Language Models for Knowledge Extraction](https://ceur-ws.org/Vol-4200/)**  
 F. A. Merra, K. Skračić, D. Malitesta, J. Golebiowski, P. Minervini  
@@ -303,9 +350,14 @@ C. Pomo, D. Jannach, Y. Kim, D. Malitesta, A. C. M. Mancino, J. McAuley, A. Melc
 L. Boratto, D. Malitesta, M. Marras, G. Medda, C. Musto, E. Purificato  
 *Communications in Computer and Information Science (CCIS), vol. 2197, Springer, 2025* (Glasgow, UK, March 24, 2024)
 
+</details>
+
 ---
 
 # Tutorials and other contributions
+
+<details class="year-block" markdown="1">
+<summary>2025</summary>
 
 * **[Graph Machine Learning with Missing Multimodal Information](https://www.researchgate.net/publication/399584501_Graph_Machine_Learning_with_Missing_Multimodal_Information)**  
 D. Malitesta, F. D. Malliaros  
@@ -315,10 +367,10 @@ D. Malitesta, F. D. Malliaros
 A. C. M. Mancino, M. Attimonelli, A. Di Fazio, D. Malitesta, T. Di Noia  
 *Tutorial @ RecSys 2025* (see the related paper above)
 
-* **[Graph Neural Networks for Recommendation: Reproducibility, Graph Topology, and Node Representation](https://arxiv.org/pdf/2310.11270.pdf)**  
-D. Malitesta, C. Pomo, T. Di Noia  
-*Tutorial @ LoG 2023*  
-\[[**website**](https://sisinflab.github.io/tutorial-gnns-recsys-log2023/)\]\[[**code**](https://github.com/sisinflab/tutorial-gnns-recsys-log2023)\]
+</details>
+
+<details class="year-block" markdown="1">
+<summary>2024</summary>
 
 * **[Graph Neural Networks for Recommendation leveraging Multimodal Information (Dissertation Abstract)](https://sigir.org/wp-content/uploads/2024/07/p16.pdf)**  
 D. Malitesta  
@@ -327,3 +379,16 @@ D. Malitesta
 * **[Report on the 1st International Workshop on Graph-Based Approaches in Information Retrieval (IRonGraphs 2024) at ECIR 2024](https://sigir.org/wp-content/uploads/2024/07/p09.pdf)**  
 L. Boratto, D. Malitesta, M. Marras, G. Medda, C. Musto, E. Purificato  
 *SIGIR Forum, 2024*
+
+</details>
+
+<details class="year-block" markdown="1">
+<summary>2023</summary>
+
+* **[Graph Neural Networks for Recommendation: Reproducibility, Graph Topology, and Node Representation](https://arxiv.org/pdf/2310.11270.pdf)**  
+D. Malitesta, C. Pomo, T. Di Noia  
+*Tutorial @ LoG 2023*  
+\[[**website**](https://sisinflab.github.io/tutorial-gnns-recsys-log2023/)\]\[[**code**](https://github.com/sisinflab/tutorial-gnns-recsys-log2023)\]
+
+</details>
+
