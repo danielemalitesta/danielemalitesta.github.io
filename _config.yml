@@ -10,7 +10,7 @@ locale                   : "en-US"
 title                    : "Daniele Malitesta"
 title_separator          : "-"
 name                     : &name "Daniele Malitesta"
-description              : &description "personal description"
+description              : &description "Postdoctoral researcher in graph machine learning, recommender systems, and multimodal deep learning"
 url                      : https://danielemalitesta.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "danielemalitesta/danielemalitesta.github.io"
@@ -82,9 +82,10 @@ analytics:
 author:
   name             : "Daniele Malitesta"
   avatar           : "profilo_new.jpeg"
-  bio              : "<b>Postdoc reseacher</b><br>LUISS Guido Carli University (Italy)"
+  bio              : "<b>Postdoctoral researcher</b><br>LUISS Guido Carli University (Italy)"
   location         : "Rome, Italy"
   googlescholar    : "https://scholar.google.com/citations?user=Aeg9i_IAAAAJ&hl=en"
+  orcid            : "https://orcid.org/0000-0003-2228-0333"
   email            : "d.malitesta@gmail.com"
   researchgate     : "https://www.researchgate.net/profile/Daniele_Malitesta"
   github           : "danielemalitesta"
@@ -121,6 +122,10 @@ exclude:
   - package.json
   - tmp
   - vendor
+  - Gemfile.local
+  - Gemfile.local.lock
+  - Curriculum_Vitae_Online_ENG.pdf
+  - Curriculum_Vitae_Online_ENG.zip
 keep_files:
   - .git
   - .svn

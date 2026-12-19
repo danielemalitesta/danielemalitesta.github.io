@@ -11,11 +11,39 @@ This is a non-exhaustive list of the conferences/journals I've been invited to s
 ---
 # Conferences
 
-## 2025
-* ICML
-* AAAI
+## 2027
 * ICLR
+* ICML
+* AISTATS
+* SIGIR (**Area Chair**)
+* KDD
+* The Web Conf (**Area Chair**)
 * ECIR
+
+## 2026
+* NeurIPS
+* ICML
+* AISTATS
+* The Web Conf (**Senior Program Committee**)
+* LoG
+* SIGIR
+* CIKM (**Senior Program Committee**, Resource Track)
+* RecSys
+* ECIR
+* UMAP
+
+## 2025
+* NeurIPS
+* ICML
+* ICLR
+* AAAI
+* LoG
+* KDD (\*\*outstanding reviewer\*\*)
+* CIKM
+* RecSys
+* ICTIR
+* ECIR
+* UMAP
 
 ## 2024
 * ICML
@@ -57,12 +85,22 @@ This is a non-exhaustive list of the conferences/journals I've been invited to s
 ---
 # Journals
 
+## 2026
+* ACM TORS
+* ACM TOIS
+* ACM TIST
+
+## 2025
+* IEEE TKDE
+* ACM TOIS
+
 ## 2024
-* TKDE
-* CSUR
-* TOIS
+* ACM CSUR
+* ACM TOIS
+* IEEE TKDE
+* IEEE SPL
 
 ## 2023
 * UMUAI
-* TOIS
-* TKDE
+* IEEE TKDE
+* ACM TOIS

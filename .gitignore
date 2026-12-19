@@ -1,2 +1,9 @@
 _site/
-
+.bundle/
+vendor/
+Gemfile.lock
+Gemfile.local
+Gemfile.local.lock
+Curriculum_Vitae_Online_ENG.pdf
+Curriculum_Vitae_Online_ENG.zip
+.idea/
